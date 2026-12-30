@@ -42,11 +42,11 @@
 
 ### 🎬 Últimos filmes assistidos
 
-<!-- LETTERBOXD:START -->- [The Further Mis-Adventures of Cliff Booth, 2026 - ★★★½](https://letterboxd.com/fillipe/film/the-further-mis-adventures-of-cliff-booth/)
-- [Ray Gunn, 2026](https://letterboxd.com/fillipe/film/ray-gunn/)
-- [A Perfect World, 1993](https://letterboxd.com/fillipe/film/a-perfect-world/)
-- [Avengers: Doomsday, 2026](https://letterboxd.com/fillipe/film/avengers-doomsday/)
-- [The Lord of the Rings: The Return of the King, 2003](https://letterboxd.com/fillipe/film/the-lord-of-the-rings-the-return-of-the-king/)
+<!-- LETTERBOXD:START -->- [Digger, 2026 - ★★★★½](https://letterboxd.com/fillipe143/film/digger-2026/)
+- [Mr. &amp; Mrs. Smith, 2005 - ★★★](https://letterboxd.com/fillipe143/film/mr-mrs-smith-2005/)
+- [Sherlock: A Study in Pink, 2010 - ★★★★★](https://letterboxd.com/fillipe143/film/sherlock-a-study-in-pink/)
+- [Cocaine Bear, 2023 - ★★★½](https://letterboxd.com/fillipe143/film/cocaine-bear/)
+- [Death to Smoochy, 2002 - ★★★★★](https://letterboxd.com/fillipe143/film/death-to-smoochy/)
 <!-- LETTERBOXD:END -->
 
 ---
