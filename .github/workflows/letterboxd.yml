@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '0 0 * * *' # Atualiza todo dia
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   update-letterboxd:
@@ -17,6 +20,6 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "LETTERBOXD"
-          feed_list: "https://letterboxd.com/Fillipe/rss/"
+          feed_list: "https://letterboxd.com/fillipe/rss/"
           max_post_count: 5
-          template: "- [$title]($url) ($date)$newline"
+          template: "- [$title]($url)$newline"
