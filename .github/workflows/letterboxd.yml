@@ -1,0 +1,22 @@
+name: Atualizar filmes do Letterboxd
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Atualiza todo dia
+  workflow_dispatch:
+
+jobs:
+  update-letterboxd:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Puxar filmes do Letterboxd
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "LETTERBOXD"
+          feed_list: "https://letterboxd.com/Fillipe143/rss/"
+          max_post_count: 5
+          template: "- [$title]($url) ($date)$newline"
