@@ -42,7 +42,11 @@
 
 ### 🎬 Últimos filmes assistidos
 
-<!-- LETTERBOXD:START -->
+<!-- LETTERBOXD:START -->- [The Further Mis-Adventures of Cliff Booth, 2026 - ★★★½](https://letterboxd.com/fillipe/film/the-further-mis-adventures-of-cliff-booth/)
+- [Ray Gunn, 2026](https://letterboxd.com/fillipe/film/ray-gunn/)
+- [A Perfect World, 1993](https://letterboxd.com/fillipe/film/a-perfect-world/)
+- [Avengers: Doomsday, 2026](https://letterboxd.com/fillipe/film/avengers-doomsday/)
+- [The Lord of the Rings: The Return of the King, 2003](https://letterboxd.com/fillipe/film/the-lord-of-the-rings-the-return-of-the-king/)
 <!-- LETTERBOXD:END -->
 
 ---
