@@ -40,20 +40,6 @@
 
 ---
 
-### 🎬 Últimos filmes assistidos
-
-<!-- LETTERBOXD:START -->
-<p align="left">
-  <a href="https://letterboxd.com/fillipe143/film/digger-2026/" target="_blank" title="Digger, 2026 - ★★★★½"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/3/2/6/8/8/1132688-digger-2026-0-600-0-900-crop.jpg?v=81ec883a95" width="130" alt="Digger, 2026 - ★★★★½" /></a>
-  <a href="https://letterboxd.com/fillipe143/film/mr-mrs-smith-2005/" target="_blank" title="Mr. & Mrs. Smith, 2005 - ★★★"><img src="https://a.ltrbxd.com/resized/film-poster/5/1/3/6/5/51365-mr-mrs-smith-0-600-0-900-crop.jpg?v=90968fbbd9" width="130" alt="Mr. & Mrs. Smith, 2005 - ★★★" /></a>
-  <a href="https://letterboxd.com/fillipe143/film/sherlock-a-study-in-pink/" target="_blank" title="Sherlock: A Study in Pink, 2010 - ★★★★★"><img src="https://a.ltrbxd.com/resized/sm/upload/d5/3o/wm/xz/flat,750x,075,f-pad,750x1000,f8f8f8.u1-0-600-0-900-crop.jpg?v=2e821ce6f7" width="130" alt="Sherlock: A Study in Pink, 2010 - ★★★★★" /></a>
-  <a href="https://letterboxd.com/fillipe143/film/cocaine-bear/" target="_blank" title="Cocaine Bear, 2023 - ★★★½"><img src="https://a.ltrbxd.com/resized/film-poster/7/2/1/3/3/3/721333-cocaine-bear-0-600-0-900-crop.jpg?v=4486ee174d" width="130" alt="Cocaine Bear, 2023 - ★★★½" /></a>
-  <a href="https://letterboxd.com/fillipe143/film/death-to-smoochy/" target="_blank" title="Death to Smoochy, 2002 - ★★★★★"><img src="https://a.ltrbxd.com/resized/film-poster/4/7/3/1/7/47317-death-to-smoochy-0-600-0-900-crop.jpg?v=5e03c23543" width="130" alt="Death to Smoochy, 2002 - ★★★★★" /></a>
-</p>
-<!-- LETTERBOXD:END -->
-
----
-
 ### 📊 Estatísticas no GitHub
 
 <img src="https://streak-stats.demolab.com?user=totvs-fillipe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
