@@ -36,9 +36,6 @@
   <a href="mailto:fillipe.batista@totvs.com.br">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://letterboxd.com/Fillipe143/" target="_blank">
-    <img src="https://img.shields.io/badge/Letterboxd-00E054?style=for-the-badge&logo=letterboxd&logoColor=white" alt="Letterboxd" />
-  </a>
 </p>
 
 ---
