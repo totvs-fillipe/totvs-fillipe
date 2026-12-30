@@ -17,6 +17,6 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "LETTERBOXD"
-          feed_list: "https://letterboxd.com/Fillipe143/rss/"
+          feed_list: "https://letterboxd.com/Fillipe/rss/"
           max_post_count: 5
           template: "- [$title]($url) ($date)$newline"
